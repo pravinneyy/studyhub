@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Adding base styles for Clerk components to match dark mode */
+body {
+  @apply bg-white dark:bg-black;
+}
+
+/* REMOVED all .cl-* rules from here. 
+  The theme is now 100% controlled by the 'appearance' prop 
+  in app/layout.tsx, which will fix the white box issue.
+*/
